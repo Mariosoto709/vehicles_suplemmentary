@@ -1,0 +1,11 @@
+claim,source,field,operation,value
+Median C minus B over the 27 domains at +5% cost (main estimator),data/DOMAIN_AGGREGATES_27.csv,C_minus_B_pp,median of 27 domain medians,4.14
+Domains with C better / equal / worse than B at +5%,data/DOMAIN_AGGREGATES_27.csv,C_minus_B_pp,count of positive / zero / negative values,23 / 4 / 0
+Exact Wilcoxon signed-rank test over the domains,data/DOMAIN_STATISTICS.json,wilcoxon,"W+ = 276, W- = 0, 23 nonzero domains",p = 2.4e-07
+B median H reduction at +5% cost (135 runs),data/ALLOWANCE_RESULTS.csv,relative_H_reduction,"median of 135 B rows at premium_budget=0.05, times 100",5.95
+C median H reduction at +5% cost (135 runs),data/ALLOWANCE_RESULTS.csv,relative_H_reduction,"median of 135 C rows at premium_budget=0.05, times 100",9.75
+Median C minus B over the 135 runs at +5%,data/ALLOWANCE_RESULTS.csv,"case, seed, relative_H_reduction","median of 135 within-pair differences C minus B, times 100",4.27
+Completed domains,data/FINAL_STATUS.json,domains,value,27
+Paired comparisons,data/FINAL_STATUS.json,ABC_comparisons,value,135
+Epsilon targets attained,data/EPSILON_ORIGINAL.csv,attained,count of true values out of 405,376
+Missed targets with a certified feasible solution elsewhere,data/EPSILON_ORIGINAL.csv,"attained, external_admissible_physical",count of false values with external_admissible_physical > 0,29

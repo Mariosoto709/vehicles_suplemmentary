@@ -1,0 +1,4 @@
+/* Navigation between panels. No scientific recalculation. */
+(()=>{'use strict';const panels=[...document.querySelectorAll('[data-panel]')],aliases={inicio:'estudio',resultados:'explorador',mapa:'explorador',variabilidad:'analisis',global:'analisis',metodo:'datos',conceptos:'datos'};
+function route(){const raw=location.hash.slice(1).split('/')[0];let name=aliases[raw]||raw||'estudio';if(!panels.some(p=>p.dataset.panel===name))name='estudio';panels.forEach(p=>{if(p.dataset.panel!==name&&!p.hidden)p.querySelectorAll('route-explorer').forEach(v=>v.pause?.());p.hidden=p.dataset.panel!==name});document.querySelectorAll('.app-navigation a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+name?'page':'false'));if(name==='explorador')requestAnimationFrame(()=>document.querySelector('#mapviewer')?.draw?.());if(raw==='mapa')document.getElementById('mapa').scrollIntoView();else window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();})();
