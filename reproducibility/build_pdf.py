@@ -71,9 +71,11 @@ def compile_sources(root, pandoc):
         # Caption anchors also cover the nine electronic-table descriptions.
         text = re.sub(r'(?m)^(\*\*)?Table S(\d+)\.', lambda m:
                       f'\\hypertarget{{table-s{m.group(2)}}}{{}}\n\n' + m.group(0), text)
-        chunks.append(text)
+        # Flow sections continuously; reserve a full page for the nine-panel figure.
+        prefix = '\\clearpage\n\n' if number == 7 else '\\Needspace{6\\baselineskip}\n\n'
+        chunks.append(prefix + text)
     result = subprocess.run([pandoc, '--from=markdown+tex_math_dollars+raw_tex+raw_html',
-                             '--to=latex', '--wrap=none'], input='\n\n\\clearpage\n\n'.join(chunks),
+                             '--to=latex', '--wrap=none'], input='\n\n'.join(chunks),
                             capture_output=True, encoding='utf-8', check=True)
     body = result.stdout
     body = body.replace(r'\begin{figure}', r'\begin{figure}[H]')

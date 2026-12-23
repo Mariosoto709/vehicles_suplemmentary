@@ -36,4 +36,4 @@ Table S2. Benchmark domains and operating inputs.
 
 All operational inputs, including preparation, service and maximum duration, appear in [OPERATIONAL_PARAMETERS.csv](../data/OPERATIONAL_PARAMETERS.csv). [FINAL_INVENTORY.csv](../data/FINAL_INVENTORY.csv) identifies the domains and reference classes; [SEEDS_AND_COSTS_27.csv](../data/SEEDS_AND_COSTS_27.csv) records instance SHA-256 values and generation and optimization seeds. A reference front applies to the path catalog and operating model of its domain, not to an unconstrained citywide optimum.
 
-Operating inputs were adopted from the versioned internal GLIMS configuration and frozen as scenario assumptions. Capacities come from the vehicle-model records; monetary rates come from the separate cost catalog. These inputs are not estimates calibrated to observed delivery operations.
+Operating inputs were adopted from versioned internal configuration records and fixed as scenario assumptions. Capacities come from vehicle-model records, while monetary rates come from a separate cost catalog. These inputs are not estimates calibrated to observed delivery operations.
