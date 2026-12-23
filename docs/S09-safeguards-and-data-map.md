@@ -1,8 +1,8 @@
 # S9. Numerical safeguards, limitations and data map
 
-Reported objectives are retained at original precision for dominance, epsilon admissibility and certification. Display rounding must not alter decisions. The largest raw shortfall of C relative to B within an allowance is $1.58\times10^{-9}$ H units, below the diagnostic comparison tolerance of $10^{-9}$ relative units. Six C zero-premium selections are unavailable, with economic gaps approximately EUR 0.018–0.395 above A. Original data are not replaced or silently repaired.
+Reported objectives are retained at original precision for dominance, epsilon admissibility and certification. Display rounding must not alter decisions. The largest raw shortfall of C relative to B within an allowance is $1.58\times10^{-9}$ H units, below the diagnostic comparison tolerance of $10^{-9}$ relative units. Six C zero-premium selections are unavailable, with economic gaps approximately EUR 0.018-0.395 above A.
 
-The nine exact N8 references apply only to their path catalogues and operating models. The 18 N20/N50 references are heuristic. A combined reference front across compatible seeds may be useful descriptively, but it is not the independent achievement of any one search or proof of global Pareto optimality. Historical involvement is not measured crash risk or an expected causal effect.
+The nine exact N8 references apply only to their path catalogs and operating models. The 18 N20/N50 references are heuristic. A combined reference front across compatible seeds may be useful descriptively, but it is not the independent achievement of any one search or proof of global Pareto optimality. Historical involvement is not measured crash risk or an expected causal effect.
 
 | Artifact                                        | Role                                                |
 |:------------------------------------------------|:----------------------------------------------------|
@@ -18,7 +18,7 @@ The nine exact N8 references apply only to their path catalogues and operating m
 
 Table S15. Original supporting artifacts and roles.
 
-Data availability note. This repository provides the analysis tables and the completion summary. It does not reproduce the underlying physical route-certificate SQLite databases, the full acquired road network or the full original optimization journals. Budget-selection microdata are included in [ALLOWANCE_RESULTS.csv](../data/ALLOWANCE_RESULTS.csv). No new optimization, OSRM acquisition or route recertification was performed in preparing this supplement.
+Data availability note. This repository provides the analysis tables and the completion summary. It does not reproduce the underlying physical route-certificate SQLite databases, the full acquired road network or the full original optimization journals. Budget-selection microdata are included in [ALLOWANCE_RESULTS.csv](../data/ALLOWANCE_RESULTS.csv). The [paired cycling table](../data/CYCLING_BC_5PCT.csv) and [read-only reconstruction procedure](../reproducibility/cycling-decomposition/README.md) support Section S11 and Table S26; reconstruction requires the original local physical archives described above.
 
 #### Archive interpretation.
 
@@ -26,7 +26,7 @@ Complete certified physical archives can contain distinct routes with coincident
 
 #### Additional backing tables.
 
-The repository also includes [ALLOWANCE_RESULTS.csv](../data/ALLOWANCE_RESULTS.csv), with the original 1,080 strategy–budget selections (1,074 available), and [BY_SIZE.csv](../data/BY_SIZE.csv), with the archived size-level summaries. These copies preserve the source bytes and do not replace the endpoint tables.
+The repository also includes [ALLOWANCE_RESULTS.csv](../data/ALLOWANCE_RESULTS.csv), with the original 1,080 strategy–budget selections (1,074 available), and [BY_SIZE.csv](../data/BY_SIZE.csv), with the archived size-level summaries. The tables retain the archived numerical values and selected-solution identifiers; the allowance selections remain distinct from the endpoint tables.
 
 ## Scope of the 50 m contextual association
 
@@ -34,7 +34,7 @@ The 50 m value is an engineering bound chosen by the authors for associating exi
 
 Missing rates remain unknown. Modal access tags are screened; prohibited/private access and unsupported bicycle steps are rejected. Corridor candidates are ranked by name/evidence and geometric distance, with identifier tie-breaks rather than rate values. Literal level signatures are normally matched, with recorded short-fragment exceptions for parking aisles and walking footways, steps or paths. Short crossing pieces can be projected to physical intersections under the implemented crossing/footprint rules. These remain approximations, not confirmed identity or a field inspection of buildings, barriers or legal accessibility.
 
-The archived rule adds zero physical distance and time: it changes the statistical association of movement already present in an OSRM path. Earlier certified partitions may be inherited; a zero fresh-proof count is not evidence that a domain has no inherited approximations. No tolerance, coefficient, route or assignment was changed for this revision, and no new tolerance sensitivity analysis was performed.
+The archived rule adds zero physical distance and time: it changes the statistical association of movement already present in an OSRM path. Some certified partitions are inherited, so the number of newly recorded approximation checks does not measure the total number of approximations in a domain. The reported results use the archived spatial rules; no independent tolerance-sensitivity result is available.
 
 ## Electronic supplementary tables
 
@@ -60,11 +60,11 @@ The following formal tables are editable machine-readable files in the same proj
 
 [PAIRED_COMPARISONS.csv](../data/PAIRED_COMPARISONS.csv).
 
-#### Table S21. Original 1,080 strategy–budget selections.
+#### Table S21. Original 1,080 strategy-budget selections.
 
 [ALLOWANCE_RESULTS.csv](../data/ALLOWANCE_RESULTS.csv).
 
-#### Table S22. New secondary aggregates for 27 domains.
+#### Table S22. Domain-level aggregates for 27 domains.
 
 [DOMAIN_AGGREGATES_27.csv](../data/DOMAIN_AGGREGATES_27.csv).
 

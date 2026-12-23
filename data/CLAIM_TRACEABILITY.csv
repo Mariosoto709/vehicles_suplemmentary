@@ -9,3 +9,8 @@ Completed domains,data/FINAL_STATUS.json,domains,value,27
 Paired comparisons,data/FINAL_STATUS.json,ABC_comparisons,value,135
 Epsilon targets attained,data/EPSILON_ORIGINAL.csv,attained,count of true values out of 405,376
 Missed targets with a certified feasible solution elsewhere,data/EPSILON_ORIGINAL.csv,"attained, external_admissible_physical",count of false values with external_admissible_physical > 0,29
+Cycling paired selections at +5% cost,data/CYCLING_BC_5PCT.csv,"case,seed",count paired rows and distinct domains,45 pairs; 9 domains
+Intersection-led cycling H reductions at +5% cost,data/CYCLING_BC_5PCT.csv,primary_component,count intersection / unchanged,40 / 5
+Mean signed cycling B-minus-C H contributions at +5% cost,data/CYCLING_BC_5PCT.csv,"delta_corridor,delta_signal,delta_other,delta_total",within-domain five-seed mean then equal mean of nine domains,corridor=0.20318367151422878; signal=4.3665556398094756; other=-0.15616590160299582; total=4.4135734097207084
+Aggregate intersection share of the cycling B-minus-C difference,data/CYCLING_BC_5PCT.csv,"delta_intersection,delta_total","100*sum(delta_intersection)/sum(delta_total); accounting ratio, not causal",95.396390800553462%
+Structural changes in official B/C physical selections at +5% cost,data/ALLOWANCE_RESULTS.csv,"case,seed,id,physical","compare customer partitions and directed orders, ignoring tour numbering; official H,C,id tie break",79 grouping; 43 order only; 13 unchanged

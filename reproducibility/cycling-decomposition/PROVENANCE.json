@@ -1,0 +1,14 @@
+{
+  "analysis": "Frozen E1 cycling B-to-C component decomposition at the 5% allowance",
+  "source_package": "s11-cycling-intersection-decomposition-20261222",
+  "source_package_manifest_sha256": "cbf48fb8f7138b2f9101b995b2ee4ace6603b72d23fac606010efcf7441b6a67",
+  "source_validation_date": "2026-12-22",
+  "original_script_preserved_byte_for_byte": true,
+  "new_optimization_or_certification": false,
+  "original_E1_archives_included": false,
+  "files": {
+    "data/CYCLING_BC_5PCT.csv": "194b3ec0cf23f1c1cf6a73931ea6348eed01084e4fc436902d3699a7192beae9",
+    "reproducibility/cycling-decomposition/verify_cycling_decomposition.py": "a295bc55705b393c83214a922dd81d798d35cc586381213181bab1a0fe83cd98",
+    "reproducibility/cycling-decomposition/VALIDATION.json": "600fb0455595e629f240f8f1c43fc97102535b2efea10447a599a339bbdafb18"
+  }
+}
