@@ -104,10 +104,14 @@ def main():
                         help='Allow Tectonic to fetch missing standard TeX resources')
     args = parser.parse_args(); root = args.root.resolve()
     source = compile_sources(root, args.pandoc)
-    (root / 'supplementary.tex').write_text(source, encoding='utf-8', newline='\n')
     with tempfile.TemporaryDirectory(prefix='vehicles-supp-') as tmp:
+        work = Path(tmp)
+        (work/'supplementary.tex').write_text(source, encoding='utf-8', newline='\n')
+        (work/'figures').mkdir()
+        for figure in (root/'figures').glob('*.pdf'):
+            shutil.copyfile(figure, work/'figures'/figure.name)
         run = subprocess.run([args.tectonic, *([] if args.allow_downloads else ['--only-cached']), '--keep-logs', '--outdir', tmp,
-                              'supplementary.tex'], cwd=root, capture_output=True,
+                              'supplementary.tex'], cwd=work, capture_output=True,
                              encoding='utf-8', errors='replace')
         print(run.stdout); print(run.stderr)
         if run.returncode: raise SystemExit(run.returncode)

@@ -1,6 +1,6 @@
 # Rebuilding and checking the supplement
 
-The Markdown sections in `docs/` are the editable source for `supplementary.tex` and `supplementary.pdf`. The generated PDF contains S1-S11, the formatted tables and Figures S1-S2. Tables S16-S24 are electronic CSV tables; their descriptions and file links are included in S9.
+The Markdown sections in `docs/` are the primary editable source for the derived `supplementary.pdf`. The generated PDF contains S1-S11, the formatted tables and Figures S1-S2. Tables S16-S24 are electronic CSV tables; their descriptions and file links are included in S9.
 
 ## PDF build
 
@@ -18,7 +18,7 @@ The default uses cached TeX resources. On initial setup, allow Tectonic to downl
 python -B reproducibility/build_pdf.py --allow-downloads
 ```
 
-Use `--pandoc PATH` and `--tectonic PATH` if the executables are not on PATH. The optional `TECTONIC_CACHE_DIR` environment variable selects a TeX resource cache. Intermediate TeX files are confined to a temporary directory. Edit the Markdown sources rather than `supplementary.tex`.
+Use `--pandoc PATH` and `--tectonic PATH` if the executables are not on PATH. The optional `TECTONIC_CACHE_DIR` environment variable selects a TeX resource cache. Generated LaTeX and all compilation intermediates stay in a temporary directory and are not maintained in the repository. Edit the Markdown sources and rebuild the PDF.
 
 ## Table and integrity checks
 

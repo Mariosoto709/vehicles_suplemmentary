@@ -56,6 +56,7 @@ All files are plain CSV (comma-separated, UTF-8, header in the first row) or JSO
 | `CYCLING_BC_5PCT.csv` | 45 | Original selected cycling B/C physical IDs at 5%, corridor and signal-flagged/other intersection H, signed B-minus-C differences, accepted visit counts and source-completion hashes (Section S11; Table S26). |
 | `SELECTED_OPERATIONAL_SUMMARY.csv` | 6 | Median tours, distance and duration of the selected solutions by mode and strategy. |
 | `FINAL_STATUS.json` | – | Completion summary of the experimental campaign: domains, paired comparisons, exact and preliminary references, certificates checked and completion time. |
+| `CATALOGUE_PATH_COUNTS.csv` | 27 | Retained ordered stop-pair and path counts, per-pair maxima, counts above four, and frozen catalog/manifest paths and SHA-256 identities. Descriptive inventory of existing catalogs, not a new acquisition. |
 | `CLAIM_TRACEABILITY.csv` | 15 | Key numbers of the article, with the file, field and operation that reproduce each one. |
 
 ## Paired cycling decomposition (S11)

@@ -38,6 +38,14 @@ def main():
         if Path(name).suffix in ('.csv','.json','.py'):
             data=data.replace(b'\r\n',b'\n')
         assert hashlib.sha256(data).hexdigest()==digest, name
+    catalogs=rows(root/'data/CATALOGUE_PATH_COUNTS.csv')
+    assert len(catalogs)==27 and len({r['domain'] for r in catalogs})==27
+    assert sum(int(r['pairs']) for r in catalogs)==27124
+    assert max(int(r['maximum']) for r in catalogs)==8
+    assert sum(int(r['pairs_above_four']) for r in catalogs)==179
+    assert sum(int(r['pairs_above_four'])>0 for r in catalogs)==10
+    for r in catalogs:
+        assert re.fullmatch(r'[0-9a-f]{64}',r['sha256'])
     status=json.loads((root/'data/FINAL_STATUS.json').read_text())
     assert (status['domains'],status['ABC_comparisons'],status['exact_references'],status['preliminary_references'])==(27,135,9,18)
     eps=rows(root/'data/EPSILON_ORIGINAL.csv')

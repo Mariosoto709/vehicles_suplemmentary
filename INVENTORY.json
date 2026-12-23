@@ -68,7 +68,8 @@
     "figures/search-exact.png": "f8caacea235c1ea490cbfa5fe609d6f5e54e65f75ddfe6853cc4cb40ccf33e00",
     "reproducibility/cycling-decomposition/PROVENANCE.json": "fff58af6774185a8f9521e43b3abafaa57af6ac2a77def2ace13dad7a06a0e15",
     "reproducibility/cycling-decomposition/VALIDATION.json": "7f91fae27b033b341cb6aadf8c8a9dd96569fb69de4b9ba1644cad73524cef5b",
-    "reproducibility/cycling-decomposition/verify_cycling_decomposition.py": "a295bc55705b393c83214a922dd81d798d35cc586381213181bab1a0fe83cd98"
+    "reproducibility/cycling-decomposition/verify_cycling_decomposition.py": "a295bc55705b393c83214a922dd81d798d35cc586381213181bab1a0fe83cd98",
+    "data/CATALOGUE_PATH_COUNTS.csv": "a025f4c4556bc43739033218a9e14266919258a51c754b60e9f57bbad025c577"
   },
   "text_hash_normalization": "CRLF-to-LF for CSV, JSON and Python; binary figure bytes unchanged",
   "build_tools": {
@@ -78,8 +79,10 @@
   },
   "publication_files": [
     ".gitignore",
+    "README.md",
     "data/ALLOWANCE_RESULTS.csv",
     "data/BY_SIZE.csv",
+    "data/CATALOGUE_PATH_COUNTS.csv",
     "data/CLAIM_TRACEABILITY.csv",
     "data/CYCLING_BC_5PCT.csv",
     "data/DOMAIN_AGGREGATES_27.csv",
@@ -89,8 +92,8 @@
     "data/FINAL_INVENTORY.csv",
     "data/FINAL_RESULTS_135.csv",
     "data/FINAL_STATUS.json",
-    "data/H_COMPONENT_SUMMARY.csv",
     "data/H_COMPONENTS_5PCT_270.csv",
+    "data/H_COMPONENT_SUMMARY.csv",
     "data/INITIAL_POOLS.csv",
     "data/MODEL_METADATA.csv",
     "data/MODEL_PARAMETERS.csv",
@@ -99,8 +102,8 @@
     "data/PAIRED_COMPARISONS.csv",
     "data/README.md",
     "data/RUN_BASES_AND_METRICS.csv",
-    "data/SEED_ROBUSTNESS.csv",
     "data/SEEDS_AND_COSTS_27.csv",
+    "data/SEED_ROBUSTNESS.csv",
     "data/SELECTED_OPERATIONAL_SUMMARY.csv",
     "data/TEMPORAL_VALIDATION_6.csv",
     "data/VALIDATION_COMPARISONS_ORIGINAL.csv",
@@ -121,15 +124,13 @@
     "figures/N50-budget-robustness.png",
     "figures/search-exact.pdf",
     "figures/search-exact.png",
-    "README.md",
+    "reproducibility/README.md",
     "reproducibility/build_pdf.py",
     "reproducibility/check_supplement.py",
     "reproducibility/cycling-decomposition/PROVENANCE.json",
     "reproducibility/cycling-decomposition/README.md",
     "reproducibility/cycling-decomposition/VALIDATION.json",
     "reproducibility/cycling-decomposition/verify_cycling_decomposition.py",
-    "reproducibility/README.md",
-    "supplementary.pdf",
-    "supplementary.tex"
+    "supplementary.pdf"
   ]
 }
