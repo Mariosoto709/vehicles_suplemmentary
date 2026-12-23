@@ -1,0 +1,4 @@
+# Preserve bytes of the validated S11 artifacts across Windows/Linux checkouts.
+data/CYCLING_BC_5PCT.csv -text
+reproducibility/cycling-decomposition/verify_cycling_decomposition.py -text
+reproducibility/cycling-decomposition/VALIDATION.json -text whitespace=cr-at-eol

@@ -8,7 +8,7 @@
 
 Table S7. Original epsilon-target attainment by size.
 
-The 29 misses occur in four domain-mode combinations. For each missed bound, a certified solution satisfying it exists elsewhere in the archives of the same domain; it is reported in the provenance table but not credited to the search that missed the bound.
+The 29 unattained targets occur in four domain-mode combinations. For each missed bound, a certified solution satisfying it exists elsewhere in the archives of the same domain; it is reported in the provenance table but not credited to the search that missed the bound.
 
 | Domain          | Missed targets |
 |:----------------|:---------------|
@@ -19,4 +19,4 @@ The 29 misses occur in four domain-mode combinations. For each missed bound, a c
 
 Table S8. Domains with originally unattained epsilon targets.
 
-In all 135 N8 constrained subproblems, the best cost found by the epsilon searches equals the exact constrained optimum within the path catalogue. This does not imply that three bounds recover the complete exact Pareto front.
+In all 135 N8 constrained subproblems, the best cost found by the epsilon searches equals the exact constrained optimum within the path catalog. Attainment at these three bounds is distinct from recovery of the complete exact Pareto front.

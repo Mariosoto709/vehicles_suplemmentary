@@ -1,0 +1,37 @@
+# Rebuilding and checking the supplement
+
+The Markdown sections in `docs/` are the editable source for `supplementary.tex` and `supplementary.pdf`. The generated PDF contains S1-S11, the formatted tables and Figures S1-S2. Tables S16-S24 are electronic CSV tables; their descriptions and file links are included in S9.
+
+## PDF build
+
+Requirements: Python 3.10+, Pandoc and Tectonic. Pandoc converts Markdown and mathematical notation to LaTeX; Tectonic compiles the result. The build uses the existing vector PDF figures. No scientific calculation is performed.
+
+From the repository root:
+
+```powershell
+python -B reproducibility/build_pdf.py
+```
+
+The default uses cached TeX resources. On initial setup, allow Tectonic to download missing standard resources:
+
+```powershell
+python -B reproducibility/build_pdf.py --allow-downloads
+```
+
+Use `--pandoc PATH` and `--tectonic PATH` if the executables are not on PATH. The optional `TECTONIC_CACHE_DIR` environment variable selects a TeX resource cache. Intermediate TeX files are confined to a temporary directory. Edit the Markdown sources rather than `supplementary.tex`.
+
+## Table and integrity checks
+
+Python's standard library is sufficient:
+
+```powershell
+python -B reproducibility/check_supplement.py
+```
+
+The check verifies section/table/figure numbering, local links, protected scientific-file hashes, original epsilon attainment, the distinction between 135-run and 27-domain summaries, and the cycling table's official selected IDs and component sums. It does not rerun searches, fit models, call OSRM or recertify routes. `INVENTORY.json` records the publication files and protected-source identities. For portable checks, these inventory hashes normalize CRLF to LF in CSV, JSON and Python files; binary figure hashes use their original bytes. This does not change any file or the original E1 manifests. The cycling source reconstruction separately retains its original raw-byte identity checks. A visual check of the rebuilt PDF remains necessary after layout changes.
+
+The PDF build was validated with Pandoc 3.11 and Tectonic 0.17.0; the table checks used Python 3.12.2. The two original figure PDFs are included without alteration.
+
+## Physical accounting reconstruction
+
+The [cycling decomposition procedure](cycling-decomposition/README.md) additionally requires the complete authorized E1 physical archives and `ijson`. Those large local resources are not included here. The original source-reconstruction report remains available in that directory, separately from the publication build and table checks.

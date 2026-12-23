@@ -10,4 +10,4 @@ The experiment records search times, initialization accounting, archive sizes an
 
 Table S14. Descriptive effort of original executions.
 
-The summed execution time of the 135 runs is 37,794.10 seconds (about 10.5 hours of computation, not calendar time); runs were executed sequentially. **\[DATA NEEDED: processor, memory and operating system of the machine used.\]** The times are not a controlled, hardware-normalized benchmark.
+The summed execution time of the 135 runs is 37,794.10 seconds (about 10.5 hours of computation, not calendar time); runs were executed sequentially. Runs used a Windows-based HP laptop with an AMD Ryzen 5 3450U processor (four cores, eight logical processors). A subsequent hardware inventory recorded 20 GiB of installed RAM; the preserved environment validation reports Python 3.12.2. The exact RAM configuration and Windows build during execution were not recorded. The recorded times describe these executions rather than a hardware-normalized benchmark.

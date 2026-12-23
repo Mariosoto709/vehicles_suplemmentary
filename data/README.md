@@ -24,7 +24,7 @@ All files are plain CSV (comma-separated, UTF-8, header in the first row) or JSO
 | `FINAL_INVENTORY.csv` | 27 | One row per domain: `size`, `area`, `mode`, number of `parcels`, and `reference` (type of epsilon reference front: exact for N8, preliminary for N20 and N50). |
 | `SEEDS_AND_COSTS_27.csv` | 27 | Seeds and operating rules per domain. `instance_sha256`: hash of the instance file. `address_seed`, `demand_seed`: seeds used to draw delivery points and parcels. `optimization_seeds`: the five run seeds. `preliminary_seed`: seed of the run used to build the epsilon reference (empty for N8). `instance_master_seed`: master seed of the instance generator. Operating columns as in `OPERATIONAL_PARAMETERS.csv`. |
 | `OPERATIONAL_PARAMETERS.csv` | 27 | Per domain: vehicle `capacity` (parcels), `preparation_min` per tour, `service_min` per stop, `maximum_duration_min` of a tour, `cost_per_km` (EUR) and `labor_per_hour` (EUR). |
-| `MODEL_METADATA.csv` | 6 | One row per crash model (`unit`: corridor or intersection; `group`: motorised, cycling or pedestrian crashes): `years` of data, `n` units, `events` (crash count used), `dispersion_k` of the negative binomial, `converged`, `log_likelihood`. |
+| `MODEL_METADATA.csv` | 6 | One row per crash model (`unit`: corridor or intersection; `group`: `motorised` (motorized), cycling or pedestrian crashes): `years` of data, `n` units, `events` (crash count used), `dispersion_k` of the negative binomial, `converged`, `log_likelihood`. |
 | `MODEL_PARAMETERS.csv` | 45 | Coefficients of each model: `variable`, estimate `beta`, standard error `se` and p-value `p`. Variable names match Supplementary Table S4. |
 | `TEMPORAL_VALIDATION_6.csv` | 6 | Temporal validation of each model (fitted to 2024, evaluated on 2025; Table S5): mean absolute error (`_MAE`) and mean log-likelihood (`_mean_loglik`) for the SPF, the Empirical Bayes estimate (`EB`), raw counts (`raw`) and raw counts with a floor of 0.5 (`raw_floor05`). |
 | `VALIDATION_METRICS_ORIGINAL.csv` | 54 | Validation metrics per `unit`, `group`, `test` (temporal or spatial) and `model`: number of `units`, observed `crashes`, `mean_loglik`, `mae` and `total_predicted`. |
@@ -53,6 +53,11 @@ All files are plain CSV (comma-separated, UTF-8, header in the first row) or JSO
 | `BY_SIZE.csv` | 72 | Same summary by instance size (N8, N20, N50) instead of by domain. |
 | `H_COMPONENTS_5PCT_270.csv` | 270 | H of the B and C selections at 5% split into corridor and intersection parts, absolute and as fractions. |
 | `H_COMPONENT_SUMMARY.csv` | 6 | Median corridor and intersection H and intersection share by mode and strategy. |
+| `CYCLING_BC_5PCT.csv` | 45 | Original selected cycling B/C physical IDs at 5%, corridor and signal-flagged/other intersection H, signed B-minus-C differences, accepted visit counts and source-completion hashes (Section S11; Table S26). |
 | `SELECTED_OPERATIONAL_SUMMARY.csv` | 6 | Median tours, distance and duration of the selected solutions by mode and strategy. |
 | `FINAL_STATUS.json` | – | Completion summary of the experimental campaign: domains, paired comparisons, exact and preliminary references, certificates checked and completion time. |
-| `CLAIM_TRACEABILITY.csv` | 10 | Key numbers of the article, with the file, field and operation that reproduce each one. |
+| `CLAIM_TRACEABILITY.csv` | 15 | Key numbers of the article, with the file, field and operation that reproduce each one. |
+
+## Paired cycling decomposition (S11)
+
+[CYCLING_BC_5PCT.csv](CYCLING_BC_5PCT.csv) retains the official physical selections without reselecting ties. Its `delta_*` fields are B minus C in annual historical-involvement equivalents; positive values indicate lower H contributions in C. The five seeds are algorithmic repetitions. `semaforo` is a physical-group feature, not a verified inventory of lights crossed; `carril_bici` does not measure actual cycleway distance. See [S11](../docs/S11-cycling-intersection-decomposition.md) and the [reproducibility README](../reproducibility/cycling-decomposition/README.md) for formulas, all column definitions, frozen-source requirements and limitations. The existing marginal component summaries and original results are unchanged.

@@ -7,7 +7,6 @@ Interactive view of the archived results of the 27 domains and 135 paired runs: 
 The explorer is a static web page; it needs no server or installation.
 
 - **Locally:** download or clone the repository and open `explorer/index.html` in a browser. Some browsers block local scripts loaded by file; if the explorer stays empty, run `python -m http.server` in the repository folder and open `http://localhost:8000/explorer/`.
-- **Online:** if GitHub Pages is enabled for the repository, at `https://<user>.github.io/<repository>/explorer/`.
 
 ## Contents
 
@@ -21,5 +20,3 @@ The explorer is a static web page; it needs no server or installation.
 | `aggregates.json` | Data behind the result charts |
 
 No objective is recomputed in the browser: all values are read from the archived results of the final campaign. Map data © OpenStreetMap contributors (ODbL); crash data from Open Data BCN.
-
-Adapted from the research explorer built by S. Tejada for the project.
