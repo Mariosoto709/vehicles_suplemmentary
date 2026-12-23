@@ -132,5 +132,32 @@
     "reproducibility/cycling-decomposition/VALIDATION.json",
     "reproducibility/cycling-decomposition/verify_cycling_decomposition.py",
     "supplementary.pdf"
-  ]
+  ],
+  "computational_provenance": {
+    "osrm": {
+      "preprocessing_version": "5.26.0",
+      "evidence": "Archived data-file fingerprint with verified CRC-8; identifies file producer",
+      "routing_executable_semantic_version": null,
+      "routing_executable_status": "not_verified",
+      "container_image_sha256": "af5d4a83fb90086a43b1ae2ca22872e6768766ad5fcbb07a29ff90ec644ee409"
+    },
+    "osm": {
+      "barcelona_pbf_sha256": "407dad74926b90f367fdaeb022fe4e38b1deab388e7c00c63cf47516b15d09c7",
+      "extract_date": null,
+      "extract_date_status": "not_recovered",
+      "header_writing_program": "osmium/1.15.0"
+    },
+    "preserved_environment": {
+      "Python": "3.12.2",
+      "statsmodels": "0.15.0",
+      "NumPy": "1.26.2",
+      "SciPy": "1.13.0",
+      "pandas": "3.0.5",
+      "Shapely": "2.1.2",
+      "pyproj": "3.7.2",
+      "Python_osmium": "4.3.2"
+    },
+    "environment_scope": "Delivery-reception record and subsequent local verification; not proof of original fitting environment or every experimental run",
+    "section": "docs/S08-search-effort.md"
+  }
 }

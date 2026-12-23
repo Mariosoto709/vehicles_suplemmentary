@@ -80,4 +80,4 @@ No repository-wide license file is included. Municipal data and OpenStreetMap re
 
 ## Rebuild and verify
 
-See [reproducibility/README.md](reproducibility/README.md) for the Markdown-to-PDF build and non-optimization checks. The inventory is in [INVENTORY.json](INVENTORY.json). Tables S16-S24 are electronic CSV tables linked from S9; the PDF contains their descriptions and the remaining formatted tables.
+See [reproducibility/README.md](reproducibility/README.md) for the Markdown-to-PDF build and non-optimization checks. The inventory is in [INVENTORY.json](INVENTORY.json). [Section S8](docs/S08-search-effort.md) documents the verified preprocessing version and the limits of the recovered routing, OSM and environment provenance. Tables S16-S24 are electronic CSV tables linked from S9; the PDF contains their descriptions and the remaining formatted tables.

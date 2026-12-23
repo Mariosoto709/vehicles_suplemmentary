@@ -32,6 +32,10 @@ The check verifies section/table/figure numbering, local links, protected scient
 
 The PDF build was validated with Pandoc 3.11 and Tectonic 0.17.0; the table checks used Python 3.12.2. The two original figure PDFs are included without alteration.
 
+## Recorded computational provenance
+
+[Section S8](../docs/S08-search-effort.md) gives the preprocessing fingerprint, immutable routing-image and PBF identities, and recorded dependency versions. The underlying computational records are `outputs/rates/delivery/environment-packages.txt`, `.venv/pyvenv.cfg`, `docs/scientific-final/ENVIRONMENT_VALIDATION.json`, dataset `READY.json` bindings and the archived `barcelona-driving.osrm.timestamp` fingerprint. These source records belong to the original computational project and are not duplicated here. The routing executable's semantic version and the Barcelona extract's exact date were not verified. The recorded environment must not be attributed automatically to the original fitting machine or every historical run. `INVENTORY.json` preserves the same qualifications in structured form.
+
 ## Physical accounting reconstruction
 
 The [cycling decomposition procedure](cycling-decomposition/README.md) additionally requires the complete authorized E1 physical archives and `ijson`. Those large local resources are not included here. The original source-reconstruction report remains available in that directory, separately from the publication build and table checks.
